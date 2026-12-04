@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event For User (Hybrid App)</title>
+  <!-- Ionic Framework UI CSS & JS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@ionic/core/css/ionic.bundle.css" />
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.esm.js"></script>
+  <script nomodule src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.js"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages/Home/HomePage.css">
+  <link rel="stylesheet" href="pages/EventDetail/EventDetailPage.css">
+  <link rel="stylesheet" href="pages/Favorites/FavoritesPage.css">
+</head>
+<body>
+<ion-app>
+  <!-- Header -->
+  <ion-header class="ion-no-border">
+    <ion-toolbar color="primary">
+      <ion-title>Event For User (Hybrid App)</ion-title>
+      <ion-buttons slot="end">
+        <ion-button id="btnRefresh">
+          <ion-icon name="refresh-outline" slot="icon-only"></ion-icon>
+        </ion-button>
+      </ion-buttons>
+    </ion-toolbar>
+  </ion-header>
+
+  <!-- Main Content -->
+  <ion-content class="ion-padding">
+
+    <!-- Search Bar -->
+    <ion-searchbar id="searchBar" placeholder="Search event by name or date (DD/MM/YYYY)..." animated="true"></ion-searchbar>
+
+    <!-- Segment Navigation Tabs (Home / All Events vs Favorites) -->
+    <ion-segment id="filterSegment" value="home" color="primary">
+      <ion-segment-button value="home">
+        <ion-label>All Events</ion-label>
+      </ion-segment-button>
+      <ion-segment-button value="favorites">
+        <ion-label>⭐ Favourites</ion-label>
+      </ion-segment-button>
+    </ion-segment>
+
+    <!-- Cloud sync status (updated by app.js) -->
+    <div id="syncStatus" style="text-align: center; font-size: 0.8rem; color: #64748b; margin-top: 8px;">
+      Connecting to cloud...
+    </div>
+
+    <!-- Dynamic Page Container -->
+    <div id="eventsContainer" class="ion-margin-top"></div>
+
+  </ion-content>
+</ion-app>
+
+<!-- Event Detail Modal Component -->
+<ion-modal id="eventModal">
+  <ion-header>
+    <ion-toolbar color="primary">
+      <ion-title id="modalTitle">Event Details</ion-title>
+      <ion-buttons slot="end">
+        <ion-button id="btnCloseModal">Close</ion-button>
+      </ion-buttons>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content class="ion-padding">
+    <div id="modalBody"></div>
+  </ion-content>
+</ion-modal>
+
+<!-- Ionicons -->
+<script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://cdn.jsdelivr.net/npm/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+<!--
+  App scripts: CLASSIC scripts (no type="module"), order matters.
+  ES modules are usually blocked when a page is loaded from file:///android_asset/,
+  and the page files use window.X = {...} instead of export, so import {...} would fail.
+  Folder names are case-sensitive on Android assets.
+-->
+<script src="services/firebase/firebaseService.js"></script>
+<script src="pages/EventDetail/EventDetailPage.js"></script>
+<script src="pages/Home/HomePage.js"></script>
+<script src="pages/Favorites/FavoritesPage.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

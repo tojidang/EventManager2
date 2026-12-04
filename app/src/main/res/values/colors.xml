@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary App Palette -->
+    <color name="primary">#168C86</color>
+    <color name="primary_dark">#0F635F</color>
+    <color name="primary_light">#E0F2F1</color>
+    <color name="accent">#5B55D9</color>
+    <color name="accent_light">#EEEDFA</color>
+
+    <color name="background_light">#F4F7FB</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="text_dark">#17324D</color>
+    <color name="text_muted">#64748B</color>
+    <color name="border_light">#E2E8F0</color>
+
+    <color name="status_green">#10B981</color>
+    <color name="status_green_bg">#D1FAE5</color>
+    <color name="status_orange">#F59E0B</color>
+    <color name="status_orange_bg">#FEF3C7</color>
+    <color name="status_red">#EF4444</color>
+
+    <color name="favourite_red">#E11D48</color>
+</resources>

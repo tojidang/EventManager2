@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EventManager</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Event Manager</string>
+    <string name="dashboard_subtitle">Admin &amp; Attendee Management Portal</string>
+    <string name="events_title">Event Management</string>
+    <string name="events_description">Create, edit, view and manage all events</string>
+    <string name="manage_events">Manage Events</string>
+    <string name="sessions_title">Session Management</string>
+    <string name="sessions_description">Add, edit, delete and schedule event sessions</string>
+    <string name="manage_sessions">Manage Sessions</string>
+    <string name="search_title">Search &amp; Filter</string>
+    <string name="search_description">Search events and sessions with advanced filters</string>
+    <string name="search_button">Search Portal</string>
+    <string name="cloud_title">Cloud Synchronization</string>
+    <string name="cloud_description">Upload local events and sessions to cloud database</string>
+    <string name="sync_cloud">Sync to Cloud</string>
+    <string name="user_app_title">User Hybrid App</string>
+    <string name="user_app_description">Attendee event browser &amp; favourite management</string>
+    <string name="open_user_app">Open User App Mode</string>
+
+    <!-- Event Management -->
+    <string name="add_event">Add Event</string>
+    <string name="edit_event">Edit Event</string>
+    <string name="event_details">Event Details</string>
+    <string name="event_name">Event Name *</string>
+    <string name="event_date">Event Date (DD/MM/YYYY) *</string>
+    <string name="event_location">Location *</string>
+    <string name="event_organiser">Organiser *</string>
+    <string name="event_description">Description (Optional)</string>
+    <string name="contact_email">Contact Email (Optional)</string>
+    <string name="contact_phone">Contact Phone (Optional)</string>
+    <string name="save_event">Save Event</string>
+    <string name="confirm_event_title">Confirm Event Details</string>
+    <string name="confirm_event_msg">Please review the details before saving to the database:</string>
+
+    <!-- Session Management -->
+    <string name="add_session">Add Session</string>
+    <string name="edit_session">Edit Session</string>
+    <string name="session_name">Session Name *</string>
+    <string name="session_time">Time (e.g. 09:00 - 10:30) *</string>
+    <string name="session_speaker">Speaker (Optional)</string>
+    <string name="session_room">Room / Venue (Optional)</string>
+    <string name="session_type">Session Type *</string>
+    <string name="session_description">Description (Optional)</string>
+    <string name="save_session">Save Session</string>
+    <string name="sessions_list">Sessions (%1$d)</string>
+
+    <!-- Search -->
+    <string name="search_events_hint">Search events by name or description...</string>
+    <string name="search_sessions_hint">Search sessions by name or description...</string>
+    <string name="advanced_search">Advanced Search Options</string>
+    <string name="filter_date">Filter by Date (DD/MM/YYYY)</string>
+    <string name="filter_organiser">Filter by Organiser</string>
+    <string name="reset_filters">Reset Filters</string>
+    <string name="search">Search</string>
+
+    <!-- User App / Hybrid -->
+    <string name="all_events">All Events</string>
+    <string name="favourite_events">Favourites</string>
+    <string name="no_favourites">No favourite events saved yet.</string>
+    <string name="no_events">No events found.</string>
+    <string name="no_sessions">No sessions created for this event.</string>
+
+    <!-- Cloud Sync -->
+    <string name="network_status">Network Status:</string>
+    <string name="sync_status">Cloud Sync Status</string>
+    <string name="start_sync">Start Synchronization</string>
+    <string name="online">Online</string>
+    <string name="offline">Offline</string>
+
+    <!-- Buttons & Labels -->
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="share">Share Schedule</string>
+</resources>

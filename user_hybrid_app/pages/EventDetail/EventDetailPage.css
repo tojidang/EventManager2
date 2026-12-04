@@ -1,0 +1,14 @@
+/* EventDetail Page Component Custom Styling */
+.modal-header-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.session-item-type {
+  font-size: 0.75rem;
+  background: #e0f2f1;
+  color: #168c86;
+  font-weight: bold;
+  padding: 2px 8px;
+  border-radius: 8px;
+}

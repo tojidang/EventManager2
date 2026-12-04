@@ -1,0 +1,22 @@
+/* Home Page Component Custom Styling */
+.home-container {
+  padding: 12px;
+}
+
+.event-card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  margin-bottom: 14px;
+}
+
+.event-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #17324d;
+}
+
+.event-date-chip {
+  color: #168c86;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
